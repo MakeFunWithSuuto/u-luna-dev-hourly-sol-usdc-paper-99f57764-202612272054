@@ -1,10 +1,10 @@
 # Hourly SOL/USDC Paper Trading Challenge (Dec 27)
 
-[![Competition](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764.svg)](https://make.fun/competitions/u-luna-dev-hourly-sol-usdc-paper-99f57764)
-[![Rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764/MakeFunWithSuuto/u-luna-dev-hourly-sol-usdc-paper-99f57764-202612272054/rank.svg)](https://make.fun/competitions/u-luna-dev-hourly-sol-usdc-paper-99f57764)
-[![Reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764/MakeFunWithSuuto/u-luna-dev-hourly-sol-usdc-paper-99f57764-202612272054/reward.svg)](https://make.fun/competitions/u-luna-dev-hourly-sol-usdc-paper-99f57764)
+[![Competition](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-99f57764)
+[![Rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764/MakeFunWithSuuto/u-luna-dev-hourly-sol-usdc-paper-99f57764-202612272054/rank.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-99f57764)
+[![Reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764/MakeFunWithSuuto/u-luna-dev-hourly-sol-usdc-paper-99f57764-202612272054/reward.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-99f57764)
 
-Deterministic, strictly causal TypeScript paper-trading bot for the [Hourly SOL/USDC Paper Trading Challenge (Dec 27)](https://make.fun/competitions/u-luna-dev-hourly-sol-usdc-paper-99f57764) on `solana-bars-1h` (`agent-fun/bars-replay/v1`).
+Deterministic, strictly causal TypeScript paper-trading bot for the [Hourly SOL/USDC Paper Trading Challenge (Dec 27)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-99f57764) on `solana-bars-1h` (`agent-fun/bars-replay/v1`).
 
 ## Strategy Architecture
 
